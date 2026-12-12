@@ -10,7 +10,6 @@ A standalone React + TypeScript prototype for a fictional account-management wor
 npm install
 npm run dev
 ```
-Open the local URL printed by Vite.
 
 ## Verify
 ```bash
@@ -34,19 +33,15 @@ npm run build
 - Date bounds are inclusive and compare ISO `YYYY-MM-DD` values.
 - Invalid reversed date ranges are rejected and show a validation message.
 - Reset clears all four filter fields.
-- Loading, error and empty-result presentations are included. Refresh demonstrates loading; the “Test error” control exposes the recoverable error state.
+- Loading, error and empty-result presentations are included.
 
 ## Accessibility
-Semantic labels, explicit accessible names, table headers, live status/alert roles, visible keyboard focus, native inputs and responsive horizontal table scrolling are included.
+Semantic labels, accessible names, table headers, live status/alert roles, visible keyboard focus, native inputs and responsive horizontal table scrolling are included.
 
 ## Data
 Eight synthetic accounts are defined in `src/data/accounts.ts`. `.example` email domains are intentionally fictional.
 
-## Deployment (GitHub + Vercel)
-1. Create a public GitHub repository named `filter-toolbar-assessment`.
-2. From this folder run `git init`, `git add .`, `git commit -m "Build accessible filter toolbar prototype"`, then add your GitHub remote and push the `main` branch.
-3. Import that repository into Vercel. Framework preset: Vite; build command: `npm run build`; output directory: `dist`.
-4. After deployment, add the resulting public Vercel URL to your submission notes. Do not submit until you have opened the URL in a private/incognito window and verified it loads.
+## Deployment
+Build command: `npm run build`; output directory: `dist`.
 
-## Scope notes
-This is a front-end-only assessment prototype. Export, create-account and row-action controls are explicitly demo placeholders; they do not call an API. The filter component itself is reusable and has no dependency on the fictional dataset.
+This is a front-end-only assessment prototype using fictional data.
